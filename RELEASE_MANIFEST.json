@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "amp_fp16_model.pth",
+      "run": "amp_fp16",
+      "sha256": "f5edc1917197b7d29bd98ff76ef1b4f1c747281cfa9bce47e086845e16d99048",
+      "bytes": 57833574
+    }
+  ]
+}
