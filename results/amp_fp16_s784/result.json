@@ -1,0 +1,51 @@
+{
+  "model": "amp_fp16_s784",
+  "group": "OPT",
+  "stage": "S-train",
+  "metric": "mAP50_FL36_36cls",
+  "value": 0.5877472036074534,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.05
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-22 00:12:23",
+  "extra": {
+    "method": "amp",
+    "args": {
+      "method": "amp",
+      "name": "amp_fp16_s784",
+      "epochs": 30,
+      "lr": 0.0001,
+      "img": 608,
+      "bs": 2,
+      "accum": 4,
+      "eval_bs": 4,
+      "workers": 4,
+      "pbn_images": 1600,
+      "calib_images": 256,
+      "prune_ratio": 0.3,
+      "rank": 8,
+      "alpha": 16,
+      "ewc_lambda": 0.01,
+      "ewc_images": 256,
+      "lwf_lambda": 1.0,
+      "kd_lambda": 1.0,
+      "buffer": 256,
+      "sizes": "416,512,608"
+    },
+    "params": 14434489,
+    "train_min": 35.3,
+    "sec_per_epoch": 70.5,
+    "recall": 0.7078548796140375,
+    "peak_vram_gb": 0.84,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 8.772623222748129,
+  "last10_loss": 0.8967761758782823,
+  "steps": 61440,
+  "gpu_h": 0.593,
+  "end": "2026-12-22 00:47:59"
+}

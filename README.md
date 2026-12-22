@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| MixedPrecision | M01 perception.detection | supervised | from_scratch | pass | 0.601 mean over 6 seeds (range 0.573 - 0.670) |
+| MixedPrecision | M01 perception.detection | supervised | from_scratch | pass | 0.602 mean over 8 seeds (range 0.573 - 0.670) |
 
 ## Method
 
@@ -26,6 +26,8 @@ Paper: Micikevicius et al., Mixed Precision Training, ICLR 2018 (arXiv:1710.0374
 | amp_fp16_s780 | 780 | pass | mAP50_FL36_36cls | 0.574 | 7.570 -> 0.909 | 0.60 | sec_per_epoch=71.700, peak_vram_gb=0.840, params=14434489 |
 | amp_fp16_s781 | 781 | pass | mAP50_FL36_36cls | 0.598 | 8.173 -> 0.900 | 0.60 | sec_per_epoch=71.200, peak_vram_gb=0.840, params=14434489 |
 | amp_fp16_s782 | 782 | pass | mAP50_FL36_36cls | 0.583 | 7.696 -> 0.914 | 0.59 | sec_per_epoch=70.300, peak_vram_gb=0.840, params=14434489 |
+| amp_fp16_s783 | 783 | pass | mAP50_FL36_36cls | 0.623 | 7.976 -> 0.885 | 0.59 | sec_per_epoch=70.600, peak_vram_gb=0.840, params=14434489 |
+| amp_fp16_s784 | 784 | pass | mAP50_FL36_36cls | 0.588 | 8.773 -> 0.897 | 0.59 | sec_per_epoch=70.500, peak_vram_gb=0.840, params=14434489 |
 
 Reference - fp32 reference:
 
@@ -37,6 +39,8 @@ Reference - fp32 reference:
 | base_fp32_s780 | 780 | pass | mAP50_FL36_36cls | 0.591 | 7.302 -> 0.915 | 0.86 | sec_per_epoch=102.600, peak_vram_gb=0.840, params=14434489 |
 | base_fp32_s781 | 781 | pass | mAP50_FL36_36cls | 0.640 | 7.760 -> 0.852 | 0.86 | sec_per_epoch=102.600, peak_vram_gb=0.840, params=14434489 |
 | base_fp32_s782 | 782 | pass | mAP50_FL36_36cls | 0.568 | 7.293 -> 0.925 | 0.84 | sec_per_epoch=100.500, peak_vram_gb=0.840, params=14434489 |
+| base_fp32_s783 | 783 | pass | mAP50_FL36_36cls | 0.601 | 7.605 -> 0.879 | 0.84 | sec_per_epoch=100.400, peak_vram_gb=0.840, params=14434489 |
+| base_fp32_s784 | 784 | pass | mAP50_FL36_36cls | 0.605 | 8.330 -> 0.880 | 0.85 | sec_per_epoch=100.900, peak_vram_gb=0.840, params=14434489 |
 
 S verdict rule: completed; training loss of the last 10 % of the steps <= 0.8 x the first 10 % (1.05 for a fine-tune that starts from a converged model, 0.95-1.0 for adaptation); value >= the job's minimum (stored in `results/<run>/result.json`). `loss.jsonl` holds every step.
 
